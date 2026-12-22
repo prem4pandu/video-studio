@@ -1,0 +1,52 @@
+{
+  "lesson": "average-fair-share",
+  "total": 85.2,
+  "segments": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 15.7
+    },
+    {
+      "id": "even-out",
+      "start": 19.4,
+      "end": 46.4
+    },
+    {
+      "id": "reading-log",
+      "start": 46.4,
+      "end": 59
+    },
+    {
+      "id": "zero-counts",
+      "start": 62.7,
+      "end": 85.2
+    }
+  ],
+  "questions": [
+    {
+      "after": "hook",
+      "prompt": "Without counting: will each friend get more than 7, or less?",
+      "choices": [
+        "More than 7",
+        "Less than 7"
+      ],
+      "answer": 1,
+      "feedback": {
+        "wrong": "Siti only has 2. Sharing makes the big piles smaller, so everyone ends up with less than 7."
+      }
+    },
+    {
+      "after": "reading-log",
+      "prompt": "Mei read 24 pages in 4 days (one day was 0). Divide by 3 or by 4?",
+      "choices": [
+        "÷ 3",
+        "÷ 4"
+      ],
+      "answer": 1,
+      "feedback": {
+        "wrong": "A day with 0 pages is still a day. 4 days, so 24 ÷ 4 = 6."
+      }
+    }
+  ]
+}

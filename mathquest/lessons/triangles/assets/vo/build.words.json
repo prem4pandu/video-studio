@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/premkumarmamidi/Development/Ideas/koobits-app/video/models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,300"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 300
+			},
+			"text": " Pip"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,300",
+				"to": "00:00:00,580"
+			},
+			"offsets": {
+				"from": 300,
+				"to": 580
+			},
+			"text": " builds"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,580",
+				"to": "00:00:00,720"
+			},
+			"offsets": {
+				"from": 580,
+				"to": 720
+			},
+			"text": " it"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,720",
+				"to": "00:00:00,980"
+			},
+			"offsets": {
+				"from": 720,
+				"to": 980
+			},
+			"text": " from"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,980",
+				"to": "00:00:01,370"
+			},
+			"offsets": {
+				"from": 980,
+				"to": 1370
+			},
+			"text": " square"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,370",
+				"to": "00:00:02,000"
+			},
+			"offsets": {
+				"from": 1370,
+				"to": 2000
+			},
+			"text": " frames."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,000",
+				"to": "00:00:02,300"
+			},
+			"offsets": {
+				"from": 2000,
+				"to": 2300
+			},
+			"text": " Four"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,300",
+				"to": "00:00:02,710"
+			},
+			"offsets": {
+				"from": 2300,
+				"to": 2710
+			},
+			"text": " straight"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,710",
+				"to": "00:00:03,200"
+			},
+			"offsets": {
+				"from": 2710,
+				"to": 3200
+			},
+			"text": " sides,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,200",
+				"to": "00:00:03,520"
+			},
+			"offsets": {
+				"from": 3200,
+				"to": 3520
+			},
+			"text": " four"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,520",
+				"to": "00:00:04,200"
+			},
+			"offsets": {
+				"from": 3520,
+				"to": 4200
+			},
+			"text": " corners"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,200",
+				"to": "00:00:04,470"
+			},
+			"offsets": {
+				"from": 4200,
+				"to": 4470
+			},
+			"text": " look"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,470",
+				"to": "00:00:04,880"
+			},
+			"offsets": {
+				"from": 4470,
+				"to": 4880
+			},
+			"text": " strong"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,880",
+				"to": "00:00:05,440"
+			},
+			"offsets": {
+				"from": 4880,
+				"to": 5440
+			},
+			"text": " right."
+		}
+	]
+}

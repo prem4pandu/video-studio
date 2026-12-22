@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/premkumarmamidi/Development/Ideas/koobits-app/video/models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,100"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 100
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,100",
+				"to": "00:00:00,540"
+			},
+			"offsets": {
+				"from": 100,
+				"to": 540
+			},
+			"text": " Here's"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,540",
+				"to": "00:00:00,630"
+			},
+			"offsets": {
+				"from": 540,
+				"to": 630
+			},
+			"text": " a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,630",
+				"to": "00:00:01,360"
+			},
+			"offsets": {
+				"from": 630,
+				"to": 1360
+			},
+			"text": " square,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,360",
+				"to": "00:00:01,630"
+			},
+			"offsets": {
+				"from": 1360,
+				"to": 1630
+			},
+			"text": " A,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,630",
+				"to": "00:00:01,890"
+			},
+			"offsets": {
+				"from": 1630,
+				"to": 1890
+			},
+			"text": " B,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,890",
+				"to": "00:00:02,140"
+			},
+			"offsets": {
+				"from": 1890,
+				"to": 2140
+			},
+			"text": " C,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,140",
+				"to": "00:00:02,580"
+			},
+			"offsets": {
+				"from": 2140,
+				"to": 2580
+			},
+			"text": " D."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,580",
+				"to": "00:00:02,780"
+			},
+			"offsets": {
+				"from": 2580,
+				"to": 2780
+			},
+			"text": " All"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,780",
+				"to": "00:00:03,050"
+			},
+			"offsets": {
+				"from": 2780,
+				"to": 3050
+			},
+			"text": " four"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,050",
+				"to": "00:00:03,420"
+			},
+			"offsets": {
+				"from": 3050,
+				"to": 3420
+			},
+			"text": " sides"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,420",
+				"to": "00:00:03,590"
+			},
+			"offsets": {
+				"from": 3420,
+				"to": 3590
+			},
+			"text": " are"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,590",
+				"to": "00:00:03,790"
+			},
+			"offsets": {
+				"from": 3590,
+				"to": 3790
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,790",
+				"to": "00:00:04,050"
+			},
+			"offsets": {
+				"from": 3790,
+				"to": 4050
+			},
+			"text": " same"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,050",
+				"to": "00:00:04,540"
+			},
+			"offsets": {
+				"from": 4050,
+				"to": 4540
+			},
+			"text": " length,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,540",
+				"to": "00:00:04,730"
+			},
+			"offsets": {
+				"from": 4540,
+				"to": 4730
+			},
+			"text": " and"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,730",
+				"to": "00:00:05,050"
+			},
+			"offsets": {
+				"from": 4730,
+				"to": 5050
+			},
+			"text": " every"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,050",
+				"to": "00:00:05,430"
+			},
+			"offsets": {
+				"from": 5050,
+				"to": 5430
+			},
+			"text": " corner"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,430",
+				"to": "00:00:05,550"
+			},
+			"offsets": {
+				"from": 5430,
+				"to": 5550
+			},
+			"text": " is"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,550",
+				"to": "00:00:05,610"
+			},
+			"offsets": {
+				"from": 5550,
+				"to": 5610
+			},
+			"text": " a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,610",
+				"to": "00:00:05,930"
+			},
+			"offsets": {
+				"from": 5610,
+				"to": 5930
+			},
+			"text": " right"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,930",
+				"to": "00:00:06,480"
+			},
+			"offsets": {
+				"from": 5930,
+				"to": 6480
+			},
+			"text": " angle."
+		}
+	]
+}

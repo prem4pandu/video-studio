@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/premkumarmamidi/Development/Ideas/koobits-app/video/models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,380"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 380
+			},
+			"text": " This"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,380",
+				"to": "00:00:00,550"
+			},
+			"offsets": {
+				"from": 380,
+				"to": 550
+			},
+			"text": " is"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,550",
+				"to": "00:00:01,180"
+			},
+			"offsets": {
+				"from": 550,
+				"to": 1180
+			},
+			"text": " PIP."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,180",
+				"to": "00:00:01,300"
+			},
+			"offsets": {
+				"from": 1180,
+				"to": 1300
+			},
+			"text": " PIP"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,300",
+				"to": "00:00:01,610"
+			},
+			"offsets": {
+				"from": 1300,
+				"to": 1610
+			},
+			"text": " needs"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,610",
+				"to": "00:00:01,730"
+			},
+			"offsets": {
+				"from": 1610,
+				"to": 1730
+			},
+			"text": " to"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,730",
+				"to": "00:00:01,910"
+			},
+			"offsets": {
+				"from": 1730,
+				"to": 1910
+			},
+			"text": " get"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,910",
+				"to": "00:00:02,160"
+			},
+			"offsets": {
+				"from": 1910,
+				"to": 2160
+			},
+			"text": " this"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,160",
+				"to": "00:00:02,470"
+			},
+			"offsets": {
+				"from": 2160,
+				"to": 2470
+			},
+			"text": " truck"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,470",
+				"to": "00:00:02,840"
+			},
+			"offsets": {
+				"from": 2470,
+				"to": 2840
+			},
+			"text": " across"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,840",
+				"to": "00:00:03,020"
+			},
+			"offsets": {
+				"from": 2840,
+				"to": 3020
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,020",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 3020,
+				"to": 3600
+			},
+			"text": " river."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:03,920"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 3920
+			},
+			"text": " Let's"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,920",
+				"to": "00:00:04,270"
+			},
+			"offsets": {
+				"from": 3920,
+				"to": 4270
+			},
+			"text": " build"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,270",
+				"to": "00:00:04,340"
+			},
+			"offsets": {
+				"from": 4270,
+				"to": 4340
+			},
+			"text": " a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,340",
+				"to": "00:00:04,800"
+			},
+			"offsets": {
+				"from": 4340,
+				"to": 4800
+			},
+			"text": " bridge."
+		}
+	]
+}

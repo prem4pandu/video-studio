@@ -1,0 +1,319 @@
+<template>
+  <style>
+    @font-face { font-family: "Patrick Hand"; src: url("assets/fonts/PatrickHand.woff2") format("woff2"); }
+    #root { position:absolute; inset:0; overflow:hidden; background:#1d4a45; }
+    #root svg.art { position:absolute; left:0; top:0; width:1920px; height:1080px; overflow:visible; }
+    #root .chalk { position:absolute; font-family:"Patrick Hand", sans-serif; white-space:nowrap; line-height:1.1; }
+    #root .b-lab { font: 64px "Patrick Hand", sans-serif; fill:#f3efe4; text-anchor:middle; dominant-baseline:central; }
+  </style>
+  <div id="root" data-composition-id="board" data-width="1920" data-height="1080" data-duration="23.6" data-layout-allow-overflow>
+    <div id="board-cam" style="position:absolute;inset:0"><svg class="art" viewBox="0 0 1920 1080"><defs>
+      <filter id="b-tex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+      <filter id="b-chalk"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/></filter>
+      <filter id="b-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000" flood-opacity="0.35"/></filter>
+      <radialGradient id="b-vig" cx="0.45" cy="0.45" r="0.75"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.38"/></radialGradient>
+      <linearGradient id="b-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.65" stop-color="#e9f0f6"/><stop offset="1" stop-color="#b9c8d8"/></linearGradient>
+  <linearGradient id="b-visor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24476d"/><stop offset="1" stop-color="#0b1f38"/></linearGradient>
+  <radialGradient id="b-ear" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#ff8a7a"/><stop offset="1" stop-color="#c8423a"/></radialGradient></defs>
+    <rect width="1920" height="1080" fill="#1d4a45"/>
+    <rect width="1920" height="1080" fill="#fff" filter="url(#b-tex)"/>
+    <ellipse cx="1300" cy="300" rx="420" ry="160" fill="#fff" opacity="0.035"/><ellipse cx="420" cy="900" rx="380" ry="120" fill="#fff" opacity="0.03"/>
+    <rect width="1920" height="1080" fill="url(#b-vig)"/>
+    <rect x="0" y="1040" width="1920" height="40" fill="#7a4d24"/><rect x="0" y="1040" width="1920" height="8" fill="#a8703a"/>
+    <rect x="240" y="1026" width="70" height="16" rx="8" fill="#f3efe4"/><rect x="330" y="1030" width="44" height="12" rx="6" fill="#ffd54a"/>
+    <g filter="url(#b-chalk)"><path class="b-ra" d="M594 380 L594 414 L560 414" stroke="#f3efe4" stroke-width="5" fill="none" opacity="0" stroke-dasharray="80" stroke-dashoffset="80"/><path class="b-ra" d="M926 380 L926 414 L960 414" stroke="#f3efe4" stroke-width="5" fill="none" opacity="0" stroke-dasharray="80" stroke-dashoffset="80"/><path class="b-ra" d="M926 780 L926 746 L960 746" stroke="#f3efe4" stroke-width="5" fill="none" opacity="0" stroke-dasharray="80" stroke-dashoffset="80"/><path class="b-ra" d="M594 780 L594 746 L560 746" stroke="#f3efe4" stroke-width="5" fill="none" opacity="0" stroke-dasharray="80" stroke-dashoffset="80"/><line id="b-tAB" x1="760" y1="358" x2="760" y2="402" stroke="#f3efe4" stroke-width="6" stroke-linecap="round" opacity="0"/><line id="b-tBC" x1="982" y1="580" x2="938" y2="580" stroke="#f3efe4" stroke-width="6" stroke-linecap="round" opacity="0"/><line id="b-tCD" x1="760" y1="802" x2="760" y2="758" stroke="#f3efe4" stroke-width="6" stroke-linecap="round" opacity="0"/><line id="b-tDA" x1="538" y1="580" x2="582" y2="580" stroke="#f3efe4" stroke-width="6" stroke-linecap="round" opacity="0"/><circle id="b-arcD" cx="0" cy="0" r="62" fill="none" stroke="#ffd54a" stroke-width="6" stroke-dasharray="0 999" transform="translate(560,780) scale(1,-1)" opacity="0"/>
+    <circle id="b-arcC" cx="0" cy="0" r="62" fill="none" stroke="#ffd54a" stroke-width="6" stroke-dasharray="0 999" transform="translate(960,780) rotate(180)" opacity="0"/><text id="b-LA" class="b-lab" x="514" y="346" opacity="0">A</text><text id="b-LB" class="b-lab" x="1006" y="346" opacity="0">B</text><text id="b-LC" class="b-lab" x="1006" y="832" opacity="0">C</text><text id="b-LD" class="b-lab" x="514" y="832" opacity="0">D</text>
+      <path id="b-diagChalk" d="M560 380 L960 780" stroke="#ffd54a" stroke-width="6" stroke-dasharray="565.7" stroke-dashoffset="565.7" opacity="0"/></g>
+    <g id="b-sq" filter="url(#b-sh)"><polygon id="b-triABC" points="560,380 960,380 960,780" fill="#ffd54a" opacity="0"/>
+    <polygon id="b-triACD" points="560,380 960,780 560,780" fill="#ffb347" opacity="0"/>
+      <g id="b-diag" opacity="0"><g id="b-sAC" ><line x1="560" y1="380" x2="960" y2="780" stroke="#a86d33" stroke-width="30" stroke-linecap="round"/><line x1="560" y1="380" x2="960" y2="780" stroke="#e2ab66" stroke-width="20" stroke-linecap="round"/><line x1="560" y1="380" x2="960" y2="780" stroke="#f6d39d" stroke-width="5" stroke-linecap="round" transform="translate(0,-5)" opacity="0.8"/></g></g>
+      <g id="b-sAB" ><line x1="560" y1="380" x2="960" y2="380" stroke="#a86d33" stroke-width="30" stroke-linecap="round"/><line x1="560" y1="380" x2="960" y2="380" stroke="#e2ab66" stroke-width="20" stroke-linecap="round"/><line x1="560" y1="380" x2="960" y2="380" stroke="#f6d39d" stroke-width="5" stroke-linecap="round" transform="translate(0,-5)" opacity="0.8"/></g><g id="b-sBC" ><line x1="960" y1="380" x2="960" y2="780" stroke="#a86d33" stroke-width="30" stroke-linecap="round"/><line x1="960" y1="380" x2="960" y2="780" stroke="#e2ab66" stroke-width="20" stroke-linecap="round"/><line x1="960" y1="380" x2="960" y2="780" stroke="#f6d39d" stroke-width="5" stroke-linecap="round" transform="translate(0,-5)" opacity="0.8"/></g><g id="b-sCD" ><line x1="960" y1="780" x2="560" y2="780" stroke="#a86d33" stroke-width="30" stroke-linecap="round"/><line x1="960" y1="780" x2="560" y2="780" stroke="#e2ab66" stroke-width="20" stroke-linecap="round"/><line x1="960" y1="780" x2="560" y2="780" stroke="#f6d39d" stroke-width="5" stroke-linecap="round" transform="translate(0,-5)" opacity="0.8"/></g><g id="b-sDA" ><line x1="560" y1="780" x2="560" y2="380" stroke="#a86d33" stroke-width="30" stroke-linecap="round"/><line x1="560" y1="780" x2="560" y2="380" stroke="#e2ab66" stroke-width="20" stroke-linecap="round"/><line x1="560" y1="780" x2="560" y2="380" stroke="#f6d39d" stroke-width="5" stroke-linecap="round" transform="translate(0,-5)" opacity="0.8"/></g>
+      <g id="b-pA"><circle cx="560" cy="380" r="13" fill="#d9a441" stroke="#7a5418" stroke-width="4"/><circle cx="556" cy="376" r="4" fill="#fff3c4"/></g><g id="b-pB"><circle cx="960" cy="380" r="13" fill="#d9a441" stroke="#7a5418" stroke-width="4"/><circle cx="956" cy="376" r="4" fill="#fff3c4"/></g><g id="b-pC"><circle cx="960" cy="780" r="13" fill="#d9a441" stroke="#7a5418" stroke-width="4"/><circle cx="956" cy="776" r="4" fill="#fff3c4"/></g><g id="b-pD"><circle cx="560" cy="780" r="13" fill="#d9a441" stroke="#7a5418" stroke-width="4"/><circle cx="556" cy="776" r="4" fill="#fff3c4"/></g></g>
+    <g filter="url(#b-sh)"><g id="b-arm"><line class="b-armo" x1="1591" y1="857.8" x2="1557" y2="923.8" stroke="#0f2a4a" stroke-width="25" stroke-linecap="round"/><line class="b-armi" x1="1591" y1="857.8" x2="1557" y2="923.8" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+  <circle id="b-hand" cx="1557" cy="923.8" r="22" fill="#fff" stroke="#0f2a4a" stroke-width="7"/></g><g transform="translate(1660,1005) scale(1.15)">
+  <ellipse id="b-shadow" cx="0" cy="0" rx="74" ry="13" fill="#000" opacity="0.28"/>
+  <g id="b-pip"><g id="b-bob">
+    <ellipse cx="0" cy="-24" rx="40" ry="12" fill="#0f2a4a"/>
+    <g id="b-armR"><path d="M58 -128 Q96 -110 104 -72" stroke="#0f2a4a" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M58 -128 Q96 -110 104 -72" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/><circle cx="104" cy="-68" r="19" fill="#fff" stroke="#0f2a4a" stroke-width="6"/></g>
+    <rect x="-62" y="-152" width="124" height="122" rx="52" fill="url(#b-body)" stroke="#0f2a4a" stroke-width="6"/>
+    <path d="M-20 -76 L20 -76 L0 -112 Z" fill="#ffd54a" stroke="#0f2a4a" stroke-width="4" stroke-linejoin="round"/>
+    <g id="b-head">
+      <circle cx="-100" cy="-236" r="19" fill="url(#b-ear)" stroke="#0f2a4a" stroke-width="5"/><circle cx="100" cy="-236" r="19" fill="url(#b-ear)" stroke="#0f2a4a" stroke-width="5"/>
+      <line x1="0" y1="-312" x2="0" y2="-346" stroke="#0f2a4a" stroke-width="7"/><circle cx="0" cy="-352" r="13" fill="#e8574a" stroke="#0f2a4a" stroke-width="5"/>
+      <rect x="-96" y="-314" width="192" height="156" rx="72" fill="url(#b-body)" stroke="#0f2a4a" stroke-width="6"/>
+      <ellipse cx="-46" cy="-292" rx="34" ry="11" fill="#fff" opacity="0.9" transform="rotate(-14 -46 -292)"/>
+      <rect x="-74" y="-290" width="148" height="100" rx="46" fill="url(#b-visor)"/>
+      <g id="b-eyes"><ellipse cx="-31" cy="-246" rx="15" ry="20" fill="#9ef3ff"/><ellipse cx="31" cy="-246" rx="15" ry="20" fill="#9ef3ff"/>
+        <circle cx="-26" cy="-254" r="5" fill="#fff"/><circle cx="36" cy="-254" r="5" fill="#fff"/></g>
+      <rect id="b-browL" x="-46" y="-282" width="30" height="7" rx="3.5" fill="#9ef3ff"/>
+      <rect id="b-browR" x="16" y="-282" width="30" height="7" rx="3.5" fill="#9ef3ff"/>
+      <ellipse id="b-mouth" cx="0" cy="-210" rx="13" ry="2.5" fill="#9ef3ff"/>
+    </g>
+  </g></g></g></g>
+  </svg>
+    <div id="b-dD" class="chalk num" style="left:590px;top:668px;font-size:46px;color:#ffd54a;opacity:0"><span id="b-nD">90</span>°</div>
+    <div id="b-dC" class="chalk num" style="left:842px;top:668px;font-size:46px;color:#ffd54a;opacity:0"><span id="b-nC">90</span>°</div>
+    <div id="b-hook" class="chalk" style="left:120px;top:90px;font-size:92px;color:#f3efe4">Can a square get <span style="color:#ffd54a">squashed?</span></div>
+    <div id="b-k1" class="chalk" style="left:1120px;top:250px;font-size:64px;color:#f3efe4;clip-path:inset(0 100% 0 0)">AB = BC = CD = DA</div>
+    <div id="b-k2" class="chalk" style="left:1120px;top:340px;font-size:64px;color:#f3efe4;clip-path:inset(0 100% 0 0)">4 right angles ∟</div>
+    <div id="b-k3" class="chalk" style="left:1120px;top:250px;font-size:64px;color:#f3efe4;clip-path:inset(0 100% 0 0)">sides → same ✓</div>
+    <div id="b-k4" class="chalk" style="left:1120px;top:340px;font-size:64px;color:#ff8f7e;clip-path:inset(0 100% 0 0)">angles → change!</div>
+    <div id="b-k5" class="chalk" style="left:1120px;top:230px;font-size:64px;color:#f3efe4;clip-path:inset(0 100% 0 0)">2 triangles</div>
+    <div id="b-k6" class="chalk" style="left:1120px;top:320px;font-size:64px;color:#f3efe4;clip-path:inset(0 100% 0 0)"><span style="font-size:150px;color:#ffd54a;text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:14px">rigid</span></div>
+    <div id="b-k7" class="chalk" style="left:1120px;top:510px;font-size:60px;color:#f3efe4;clip-path:inset(0 100% 0 0)">= can't change shape</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-arm line",{attr:{x2:1557,y2:923.8}},{attr:{x2:1300,y2:700},duration:0.5,ease:"power3.out",immediateRender:false},0.9);tl.fromTo("#b-hand",{attr:{cx:1557,cy:923.8}},{attr:{cx:1300,cy:700},duration:0.5,ease:"power3.out",immediateRender:false},0.9);
+    tl.fromTo("#b-hook",{opacity:1},{opacity:0,duration:0.3,ease:"power1.in",immediateRender:false},3.18);
+    tl.fromTo("#b-LA",{opacity:0},{opacity:1,duration:0.15,immediateRender:true},1.96);
+    tl.fromTo("#b-LB",{opacity:0},{opacity:1,duration:0.15,immediateRender:true},2.23);
+    tl.fromTo("#b-LC",{opacity:0},{opacity:1,duration:0.15,immediateRender:true},2.49);
+    tl.fromTo("#b-LD",{opacity:0},{opacity:1,duration:0.15,immediateRender:true},2.74);
+    tl.fromTo("#b-tAB",{opacity:0},{opacity:1,duration:0.12,immediateRender:true},3.65);
+    tl.fromTo("#b-tBC",{opacity:0},{opacity:1,duration:0.12,immediateRender:true},3.77);
+    tl.fromTo("#b-tCD",{opacity:0},{opacity:1,duration:0.12,immediateRender:true},3.89);
+    tl.fromTo("#b-tDA",{opacity:0},{opacity:1,duration:0.12,immediateRender:true},4.01);
+    tl.fromTo("#b-k1",{clipPath:"inset(0 100% -20% 0)"},{clipPath:"inset(0 0% -20% 0)",duration:0.8,ease:"none",immediateRender:true},3.9499999999999997);
+    tl.fromTo(".b-ra",{opacity:1,attr:{"stroke-dashoffset":80}},{opacity:1,attr:{"stroke-dashoffset":0},duration:0.3,stagger:0.12,immediateRender:true},6.15);
+    tl.fromTo("#b-k2",{clipPath:"inset(0 100% -20% 0)"},{clipPath:"inset(0 0% -20% 0)",duration:0.7,ease:"none",immediateRender:true},6.21);
+    tl.fromTo("#b-arm line",{attr:{x2:1300,y2:700}},{attr:{x2:1557,y2:923.8},duration:0.4,ease:"power2.inOut",immediateRender:false},6.9);tl.fromTo("#b-hand",{attr:{cx:1300,cy:700}},{attr:{cx:1557,cy:923.8},duration:0.4,ease:"power2.inOut",immediateRender:false},6.9);
+    tl.fromTo("#b-k1, #b-k2",{opacity:1},{opacity:0,duration:0.3,ease:"power1.in",immediateRender:false},7.44);
+    tl.to("#b-head",{rotation:-8,svgOrigin:"0 -160",duration:0.3,ease:"power2.inOut"},7.63);
+    tl.fromTo("#b-arm line",{attr:{x2:1557,y2:923.8}},{attr:{x2:992,y2:380},duration:0.45,ease:"power3.out",immediateRender:false},8.47);tl.fromTo("#b-hand",{attr:{cx:1557,cy:923.8}},{attr:{cx:992,cy:380},duration:0.45,ease:"power3.out",immediateRender:false},8.47);
+    tl.fromTo(".b-ra",{opacity:1},{opacity:0,duration:0.2,immediateRender:false},9.03);
+    tl.fromTo("#b-arcD, #b-arcC, #b-dD, #b-dC",{opacity:0},{opacity:1,duration:0.2,immediateRender:true},8.979999999999999);
+    tl.fromTo("#b-arcD, #b-arcC",{attr:{"stroke-dasharray":"0 999"}},{attr:{"stroke-dasharray":"97.4 999"},duration:0.25,immediateRender:false},8.979999999999999);
+    tl.fromTo("#b-sAB line",{attr:{x1:560,y1:380,x2:960,y2:380}},{attr:{x1:360,y1:433.6,x2:760,y2:433.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-sBC line",{attr:{x1:960,y1:380,x2:960,y2:780}},{attr:{x1:760,y1:433.6,x2:960,y2:780},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-sCD line",{attr:{x1:960,y1:780,x2:560,y2:780}},{attr:{x1:960,y1:780,x2:560,y2:780},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-sDA line",{attr:{x1:560,y1:780,x2:560,y2:380}},{attr:{x1:560,y1:780,x2:360,y2:433.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-pA circle:first-child",{attr:{cx:560,cy:380}},{attr:{cx:360,cy:433.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-pA circle:last-child",{attr:{cx:556,cy:376}},{attr:{cx:356,cy:429.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-LA",{attr:{x:514,y:346}},{attr:{x:314,y:399.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-pB circle:first-child",{attr:{cx:960,cy:380}},{attr:{cx:760,cy:433.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-pB circle:last-child",{attr:{cx:956,cy:376}},{attr:{cx:756,cy:429.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-LB",{attr:{x:1006,y:346}},{attr:{x:806,y:399.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-pC circle:first-child",{attr:{cx:960,cy:780}},{attr:{cx:960,cy:780},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-pC circle:last-child",{attr:{cx:956,cy:776}},{attr:{cx:956,cy:776},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-LC",{attr:{x:1006,y:832}},{attr:{x:1006,y:832},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-pD circle:first-child",{attr:{cx:560,cy:780}},{attr:{cx:560,cy:780},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-pD circle:last-child",{attr:{cx:556,cy:776}},{attr:{cx:556,cy:776},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-LD",{attr:{x:514,y:832}},{attr:{x:514,y:832},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-tAB",{attr:{x1:760,y1:358,x2:760,y2:402}},{attr:{x1:560,y1:411.6,x2:560,y2:455.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-tBC",{attr:{x1:982,y1:580,x2:938,y2:580}},{attr:{x1:879.1,y1:595.8,x2:840.9,y2:617.8},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-tCD",{attr:{x1:760,y1:802,x2:760,y2:758}},{attr:{x1:760,y1:802,x2:760,y2:758},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-tDA",{attr:{x1:538,y1:580,x2:582,y2:580}},{attr:{x1:440.9,y1:617.8,x2:479.1,y2:595.8},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);
+    tl.fromTo("#b-arm line",{attr:{x2:992,y2:380}},{attr:{x2:792,y2:433.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-hand",{attr:{cx:992,cy:380}},{attr:{cx:792,cy:433.6},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);
+    tl.fromTo("#b-arcD",{attr:{"stroke-dasharray":"97.4 999"}},{attr:{"stroke-dasharray":"129.9 999"},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);tl.fromTo("#b-arcC",{attr:{"stroke-dasharray":"97.4 999"}},{attr:{"stroke-dasharray":"64.9 999"},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);
+    tl.fromTo("#b-nD",{innerText:90},{innerText:120,snap:{innerText:1},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);
+    tl.fromTo("#b-nC",{innerText:90},{innerText:60,snap:{innerText:1},duration:1.3,ease:"power2.inOut",immediateRender:false},9.28);
+    tl.fromTo("#b-tAB, #b-tBC, #b-tCD, #b-tDA",{attr:{"stroke-width":6}},{attr:{"stroke-width":11},duration:0.18,yoyo:true,repeat:1,immediateRender:false},9.78);
+    tl.fromTo("#b-k3",{clipPath:"inset(0 100% -20% 0)"},{clipPath:"inset(0 0% -20% 0)",duration:0.7,ease:"none",immediateRender:true},10.19);
+    tl.fromTo("#b-k4",{clipPath:"inset(0 100% -20% 0)"},{clipPath:"inset(0 0% -20% 0)",duration:0.7,ease:"none",immediateRender:true},11.16);
+    tl.to("#b-browL",{y:-10,rotation:0,transformOrigin:"50% 50%",duration:0.18,ease:"back.out(2)"},12.15);tl.to("#b-browR",{y:-10,rotation:0,transformOrigin:"50% 50%",duration:0.18,ease:"back.out(2)"},12.15);
+    tl.to("#b-eyes",{scale:1.18,transformOrigin:"50% 50%",duration:0.15},12.15);
+    tl.fromTo("#b-pip",{y:0,scaleY:1},{keyframes:[{scaleY:0.92,duration:0.09},{y:-26,scaleY:1.05,duration:0.16,ease:"power2.out"},{y:0,scaleY:1,duration:0.22,ease:"bounce.out"}],transformOrigin:"50% 100%",immediateRender:false},12.56);
+    tl.fromTo("#b-k3, #b-k4",{opacity:1},{opacity:0,duration:0.3,ease:"power1.in",immediateRender:false},13.64);
+    tl.fromTo("#b-arm line",{attr:{x2:792,y2:433.6}},{attr:{x2:1557,y2:923.8},duration:0.35,ease:"power2.in",immediateRender:false},13.64);tl.fromTo("#b-hand",{attr:{cx:792,cy:433.6}},{attr:{cx:1557,cy:923.8},duration:0.35,ease:"power2.in",immediateRender:false},13.64);
+    tl.fromTo("#b-sAB line",{attr:{x1:360,y1:433.6,x2:760,y2:433.6}},{attr:{x1:560,y1:380,x2:960,y2:380},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-sBC line",{attr:{x1:760,y1:433.6,x2:960,y2:780}},{attr:{x1:960,y1:380,x2:960,y2:780},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-sCD line",{attr:{x1:960,y1:780,x2:560,y2:780}},{attr:{x1:960,y1:780,x2:560,y2:780},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-sDA line",{attr:{x1:560,y1:780,x2:360,y2:433.6}},{attr:{x1:560,y1:780,x2:560,y2:380},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-pA circle:first-child",{attr:{cx:360,cy:433.6}},{attr:{cx:560,cy:380},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-pA circle:last-child",{attr:{cx:356,cy:429.6}},{attr:{cx:556,cy:376},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-LA",{attr:{x:314,y:399.6}},{attr:{x:514,y:346},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-pB circle:first-child",{attr:{cx:760,cy:433.6}},{attr:{cx:960,cy:380},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-pB circle:last-child",{attr:{cx:756,cy:429.6}},{attr:{cx:956,cy:376},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-LB",{attr:{x:806,y:399.6}},{attr:{x:1006,y:346},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-pC circle:first-child",{attr:{cx:960,cy:780}},{attr:{cx:960,cy:780},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-pC circle:last-child",{attr:{cx:956,cy:776}},{attr:{cx:956,cy:776},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-LC",{attr:{x:1006,y:832}},{attr:{x:1006,y:832},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-pD circle:first-child",{attr:{cx:560,cy:780}},{attr:{cx:560,cy:780},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-pD circle:last-child",{attr:{cx:556,cy:776}},{attr:{cx:556,cy:776},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-LD",{attr:{x:514,y:832}},{attr:{x:514,y:832},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-tAB",{attr:{x1:560,y1:411.6,x2:560,y2:455.6}},{attr:{x1:760,y1:358,x2:760,y2:402},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-tBC",{attr:{x1:879.1,y1:595.8,x2:840.9,y2:617.8}},{attr:{x1:982,y1:580,x2:938,y2:580},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-tCD",{attr:{x1:760,y1:802,x2:760,y2:758}},{attr:{x1:760,y1:802,x2:760,y2:758},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-tDA",{attr:{x1:440.9,y1:617.8,x2:479.1,y2:595.8}},{attr:{x1:538,y1:580,x2:582,y2:580},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);
+    tl.fromTo("#b-arcD",{attr:{"stroke-dasharray":"129.9 999"}},{attr:{"stroke-dasharray":"97.4 999"},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);tl.fromTo("#b-arcC",{attr:{"stroke-dasharray":"64.9 999"}},{attr:{"stroke-dasharray":"97.4 999"},duration:0.9,ease:"elastic.out(1,0.45)",immediateRender:false},13.790000000000001);
+    tl.fromTo("#b-nD",{innerText:120},{innerText:90,snap:{innerText:1},duration:0.6,ease:"power2.out",immediateRender:false},13.790000000000001);
+    tl.fromTo("#b-nC",{innerText:60},{innerText:90,snap:{innerText:1},duration:0.6,ease:"power2.out",immediateRender:false},13.790000000000001);
+    tl.to("#b-browL",{y:0,rotation:0,transformOrigin:"50% 50%",duration:0.18,ease:"back.out(2)"},13.64);tl.to("#b-browR",{y:0,rotation:0,transformOrigin:"50% 50%",duration:0.18,ease:"back.out(2)"},13.64);
+    tl.to("#b-eyes",{scale:1,transformOrigin:"50% 50%",duration:0.2},13.64);
+    tl.to("#b-head",{rotation:0,svgOrigin:"0 -160",duration:0.3,ease:"power2.inOut"},13.64);
+    tl.fromTo("#b-LA",{attr:{"font-size":64}},{attr:{"font-size":88},duration:0.15,yoyo:true,repeat:1,immediateRender:false},15.65);
+    tl.fromTo("#b-diagChalk",{attr:{"stroke-dashoffset":565.7},opacity:1},{attr:{"stroke-dashoffset":0},opacity:1,duration:0.7099999999999991,ease:"power2.inOut",immediateRender:true},15.65);
+    tl.fromTo("#b-LC",{attr:{"font-size":64}},{attr:{"font-size":88},duration:0.15,yoyo:true,repeat:1,immediateRender:false},16.36);
+    tl.fromTo("#b-diag",{opacity:0,y:-60},{opacity:1,y:0,duration:0.35,ease:"back.out(2)",immediateRender:true},16.56);
+    tl.fromTo("#b-diagChalk",{opacity:1},{opacity:0,duration:0.2,immediateRender:false},16.86);
+    tl.fromTo("#b-arm line",{attr:{x2:1557,y2:923.8}},{attr:{x2:992,y2:380},duration:0.4,ease:"power3.out",immediateRender:false},17);tl.fromTo("#b-hand",{attr:{cx:1557,cy:923.8}},{attr:{cx:992,cy:380},duration:0.4,ease:"power3.out",immediateRender:false},17);
+    tl.fromTo("#b-sq",{x:0},{keyframes:[{x:-5,duration:0.05},{x:4,duration:0.05},{x:-4,duration:0.05},{x:3,duration:0.05},{x:-2,duration:0.05},{x:0,duration:0.05}],immediateRender:false},17.450000000000003);
+    tl.fromTo("#b-hand",{attr:{r:22}},{attr:{r:26},duration:0.12,yoyo:true,repeat:3,immediateRender:false},17.450000000000003);
+    tl.to("#b-browL",{y:-12,rotation:0,transformOrigin:"50% 50%",duration:0.18,ease:"back.out(2)"},18.28);tl.to("#b-browR",{y:-12,rotation:0,transformOrigin:"50% 50%",duration:0.18,ease:"back.out(2)"},18.28);
+    tl.fromTo("#b-pip",{y:0,scaleY:1},{keyframes:[{scaleY:0.92,duration:0.09},{y:-18,scaleY:1.05,duration:0.16,ease:"power2.out"},{y:0,scaleY:1,duration:0.22,ease:"bounce.out"}],transformOrigin:"50% 100%",immediateRender:false},18.28);
+    tl.fromTo("#b-arm line",{attr:{x2:992,y2:380}},{attr:{x2:1557,y2:923.8},duration:0.35,ease:"power2.in",immediateRender:false},18.68);tl.fromTo("#b-hand",{attr:{cx:992,cy:380}},{attr:{cx:1557,cy:923.8},duration:0.35,ease:"power2.in",immediateRender:false},18.68);
+    tl.fromTo("#b-triABC",{opacity:0},{opacity:0.42,duration:0.2,immediateRender:true},18.88);
+    tl.fromTo("#b-triACD",{opacity:0},{opacity:0.42,duration:0.2,immediateRender:true},19.1);
+    tl.fromTo("#b-k5",{clipPath:"inset(0 100% -20% 0)"},{clipPath:"inset(0 0% -20% 0)",duration:0.6,ease:"none",immediateRender:true},18.98);
+    tl.fromTo("#b-k6",{clipPath:"inset(0 100% -20% 0)"},{clipPath:"inset(0 0% -20% 0)",duration:0.5,ease:"none",immediateRender:true},20.169999999999998);
+    tl.to("#b-browL",{y:0,rotation:-8,transformOrigin:"50% 50%",duration:0.18,ease:"back.out(2)"},20.22);tl.to("#b-browR",{y:0,rotation:8,transformOrigin:"50% 50%",duration:0.18,ease:"back.out(2)"},20.22);
+    tl.to("#b-armR",{rotation:-150,svgOrigin:"58 -128",duration:0.3,ease:"back.out(2)"},20.22);
+    tl.to("#b-eyes",{scaleY:0.45,transformOrigin:"50% 50%",duration:0.15},20.22);
+    tl.fromTo("#b-k7",{clipPath:"inset(0 100% -20% 0)"},{clipPath:"inset(0 0% -20% 0)",duration:0.9,ease:"none",immediateRender:true},21.15);
+    tl.to("#b-armR",{rotation:0,svgOrigin:"58 -128",duration:0.3},22.6);
+    tl.fromTo("#b-eyes",{scaleY:1},{keyframes:[{scaleY:0.08,duration:0.06},{scaleY:1,duration:0.1}],transformOrigin:"50% 50%",immediateRender:false},2.9);
+    tl.fromTo("#b-eyes",{scaleY:1},{keyframes:[{scaleY:0.08,duration:0.06},{scaleY:1,duration:0.1}],transformOrigin:"50% 50%",immediateRender:false},6.1);
+    tl.fromTo("#b-eyes",{scaleY:1},{keyframes:[{scaleY:0.08,duration:0.06},{scaleY:1,duration:0.1}],transformOrigin:"50% 50%",immediateRender:false},15);
+    tl.fromTo("#b-eyes",{scaleY:1},{keyframes:[{scaleY:0.08,duration:0.06},{scaleY:1,duration:0.1}],transformOrigin:"50% 50%",immediateRender:false},22.4);
+    tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},0.00);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},1.60);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},3.20);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},4.80);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},6.40);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},8.00);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},9.60);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},11.20);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},12.80);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},14.40);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},16.00);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},17.60);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},19.20);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},20.80);tl.fromTo("#b-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},22.40);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},0.70);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},0.85);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},0.92);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},1.07);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},1.14);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},1.22);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},1.23);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},1.49);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},1.59);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},1.85);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},1.96);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},2.15);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},2.23);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},2.41);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},2.49);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},2.67);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},2.74);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},3.05);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},3.18);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},3.32);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},3.38);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},3.57);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},3.65);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},3.78);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},3.83);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},3.96);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},4.02);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},4.08);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},4.10);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},4.16);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},4.19);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},4.33);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},4.39);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},4.48);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},4.52);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},4.61);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},4.65);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},4.99);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},5.14);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},5.27);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},5.33);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},5.40);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},5.44);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},5.51);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},5.54);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},5.62);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},5.65);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},5.78);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},5.84);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},5.97);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},6.03);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},6.11);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},6.15);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},6.23);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},6.21);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},6.43);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},6.53);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},6.65);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},6.71);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},6.83);
+    tl.set("#b-mouth",{attr:{rx:13,ry:2.5}},6.94);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},7.44);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},7.57);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},7.63);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},8.05);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},8.23);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},8.40);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},8.47);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},8.69);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},8.78);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},8.97);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},9.05);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},9.24);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},9.32);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},9.52);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},9.60);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},9.73);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},9.78);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},9.89);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},9.94);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},10.04);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},10.09);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},10.33);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},10.43);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},10.60);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},10.68);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},10.85);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},10.92);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},11.00);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},11.03);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},11.12);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},11.16);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},11.34);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},11.41);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},11.59);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},11.66);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},11.87);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},11.96);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},12.09);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},12.15);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},12.29);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},12.36);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},12.50);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},12.56);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},12.74);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},12.81);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},12.99);
+    tl.set("#b-mouth",{attr:{rx:13,ry:2.5}},13.12);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},13.64);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},13.84);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},13.93);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},14.07);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},14.13);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},14.20);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},14.22);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},14.29);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},14.32);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},14.63);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},14.76);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},14.95);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},15.03);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},15.25);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},15.34);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},15.56);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},15.65);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},15.73);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},15.65);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},15.78);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},15.84);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},16.02);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},16.10);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},16.28);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},16.36);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},16.44);
+    tl.set("#b-mouth",{attr:{rx:13,ry:2.5}},16.50);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},17.10);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},17.23);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},17.28);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},17.46);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},17.53);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},17.71);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},17.78);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},17.96);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},18.03);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},18.21);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},18.28);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},18.49);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},18.58);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},18.79);
+    tl.set("#b-mouth",{attr:{rx:11,ry:12}},18.88);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},19.03);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},19.10);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},19.33);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},19.44);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},19.67);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},19.77);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},19.88);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},19.92);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},20.02);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},20.07);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},20.18);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},20.22);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},20.44);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},20.53);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},20.75);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},20.84);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},20.95);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},21.00);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},21.10);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},21.15);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},21.37);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},21.47);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},21.57);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},21.62);
+    tl.set("#b-mouth",{attr:{rx:13,ry:5}},21.82);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},21.90);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},22.03);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},22.09);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},22.22);
+    tl.set("#b-mouth",{attr:{rx:16,ry:12}},22.28);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},22.42);
+    tl.set("#b-mouth",{attr:{rx:19,ry:7}},22.47);
+    tl.set("#b-mouth",{attr:{rx:13,ry:3}},22.61);
+    tl.set("#b-mouth",{attr:{rx:13,ry:2.5}},22.72);
+    tl.set({}, {}, 23.6);
+    window.__timelines["board"] = tl;
+  </script>
+</template>

@@ -24,3 +24,15 @@ outputs/
 .hyperframes/
 **/.hyperframes/
 **/work-*/
+
+# MathQuest lessons (moved from koobits-app/video): large/binary and generated
+mathquest/models/
+mathquest/inbox/
+mathquest/work/
+mathquest/out/
+mathquest/remotion/out/
+mathquest/lessons/*/build/
+mathquest/.venv/
+mathquest/lessons/*/.media/
+mathquest/**/.waveform-cache/
+mathquest/**/.thumbnails/

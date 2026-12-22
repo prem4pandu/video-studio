@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/premkumarmamidi/Development/Ideas/koobits-app/video/models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,360"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 360
+			},
+			"text": " Look"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,360",
+				"to": "00:00:01,180"
+			},
+			"offsets": {
+				"from": 360,
+				"to": 1180
+			},
+			"text": " around."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,180",
+				"to": "00:00:01,640"
+			},
+			"offsets": {
+				"from": 1180,
+				"to": 1640
+			},
+			"text": " Roofs,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,640",
+				"to": "00:00:02,320"
+			},
+			"offsets": {
+				"from": 1640,
+				"to": 2320
+			},
+			"text": " bike"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,320",
+				"to": "00:00:02,450"
+			},
+			"offsets": {
+				"from": 2320,
+				"to": 2450
+			},
+			"text": " frames,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,450",
+				"to": "00:00:03,040"
+			},
+			"offsets": {
+				"from": 2450,
+				"to": 3040
+			},
+			"text": " cranes,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,040",
+				"to": "00:00:03,280"
+			},
+			"offsets": {
+				"from": 3040,
+				"to": 3280
+			},
+			"text": " and"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,280",
+				"to": "00:00:03,740"
+			},
+			"offsets": {
+				"from": 3280,
+				"to": 3740
+			},
+			"text": " bridges"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,740",
+				"to": "00:00:03,940"
+			},
+			"offsets": {
+				"from": 3740,
+				"to": 3940
+			},
+			"text": " all"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,940",
+				"to": "00:00:04,140"
+			},
+			"offsets": {
+				"from": 3940,
+				"to": 4140
+			},
+			"text": " use"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,140",
+				"to": "00:00:04,890"
+			},
+			"offsets": {
+				"from": 4140,
+				"to": 4890
+			},
+			"text": " triangles"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,890",
+				"to": "00:00:04,930"
+			},
+			"offsets": {
+				"from": 4890,
+				"to": 4930
+			},
+			"text": " to"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,930",
+				"to": "00:00:05,160"
+			},
+			"offsets": {
+				"from": 4930,
+				"to": 5160
+			},
+			"text": " stay"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:05,820"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 5820
+			},
+			"text": " strong."
+		}
+	]
+}

@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/premkumarmamidi/Development/Ideas/koobits-app/video/models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,030"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 30
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,030",
+				"to": "00:00:00,330"
+			},
+			"offsets": {
+				"from": 30,
+				"to": 330
+			},
+			"text": " Let's"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,330",
+				"to": "00:00:00,600"
+			},
+			"offsets": {
+				"from": 330,
+				"to": 600
+			},
+			"text": " test"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,600",
+				"to": "00:00:00,800"
+			},
+			"offsets": {
+				"from": 600,
+				"to": 800
+			},
+			"text": " one"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,800",
+				"to": "00:00:01,420"
+			},
+			"offsets": {
+				"from": 800,
+				"to": 1420
+			},
+			"text": " square,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,420",
+				"to": "00:00:01,690"
+			},
+			"offsets": {
+				"from": 1420,
+				"to": 1690
+			},
+			"text": " push"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,690",
+				"to": "00:00:01,900"
+			},
+			"offsets": {
+				"from": 1690,
+				"to": 1900
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,900",
+				"to": "00:00:02,560"
+			},
+			"offsets": {
+				"from": 1900,
+				"to": 2560
+			},
+			"text": " corner,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,560",
+				"to": "00:00:02,700"
+			},
+			"offsets": {
+				"from": 2560,
+				"to": 2700
+			},
+			"text": " it"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,700",
+				"to": "00:00:03,160"
+			},
+			"offsets": {
+				"from": 2700,
+				"to": 3160
+			},
+			"text": " leans"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,160",
+				"to": "00:00:03,800"
+			},
+			"offsets": {
+				"from": 3160,
+				"to": 3800
+			},
+			"text": " over."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,800",
+				"to": "00:00:04,070"
+			},
+			"offsets": {
+				"from": 3800,
+				"to": 4070
+			},
+			"text": " The"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,070",
+				"to": "00:00:04,310"
+			},
+			"offsets": {
+				"from": 4070,
+				"to": 4310
+			},
+			"text": " sides"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,310",
+				"to": "00:00:04,540"
+			},
+			"offsets": {
+				"from": 4310,
+				"to": 4540
+			},
+			"text": " stay"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,540",
+				"to": "00:00:04,730"
+			},
+			"offsets": {
+				"from": 4540,
+				"to": 4730
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,730",
+				"to": "00:00:05,220"
+			},
+			"offsets": {
+				"from": 4730,
+				"to": 5220
+			},
+			"text": " same,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,220",
+				"to": "00:00:05,320"
+			},
+			"offsets": {
+				"from": 5220,
+				"to": 5320
+			},
+			"text": " but"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,320",
+				"to": "00:00:05,520"
+			},
+			"offsets": {
+				"from": 5320,
+				"to": 5520
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,520",
+				"to": "00:00:05,860"
+			},
+			"offsets": {
+				"from": 5520,
+				"to": 5860
+			},
+			"text": " shape"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,860",
+				"to": "00:00:06,560"
+			},
+			"offsets": {
+				"from": 5860,
+				"to": 6560
+			},
+			"text": " changes."
+		}
+	]
+}

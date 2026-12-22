@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/premkumarmamidi/Development/Ideas/koobits-app/video/models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,270"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 270
+			},
+			"text": " Your"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,270",
+				"to": "00:00:00,540"
+			},
+			"offsets": {
+				"from": 270,
+				"to": 540
+			},
+			"text": " turn"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,540",
+				"to": "00:00:00,840"
+			},
+			"offsets": {
+				"from": 540,
+				"to": 840
+			},
+			"text": " make"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,840",
+				"to": "00:00:00,870"
+			},
+			"offsets": {
+				"from": 840,
+				"to": 870
+			},
+			"text": " a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,870",
+				"to": "00:00:01,270"
+			},
+			"offsets": {
+				"from": 870,
+				"to": 1270
+			},
+			"text": " square"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,270",
+				"to": "00:00:01,470"
+			},
+			"offsets": {
+				"from": 1270,
+				"to": 1470
+			},
+			"text": " and"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,470",
+				"to": "00:00:01,530"
+			},
+			"offsets": {
+				"from": 1470,
+				"to": 1530
+			},
+			"text": " a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,530",
+				"to": "00:00:02,110"
+			},
+			"offsets": {
+				"from": 1530,
+				"to": 2110
+			},
+			"text": " triangle"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,110",
+				"to": "00:00:02,350"
+			},
+			"offsets": {
+				"from": 2110,
+				"to": 2350
+			},
+			"text": " with"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,350",
+				"to": "00:00:02,660"
+			},
+			"offsets": {
+				"from": 2350,
+				"to": 2660
+			},
+			"text": " straws"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,660",
+				"to": "00:00:02,980"
+			},
+			"offsets": {
+				"from": 2660,
+				"to": 2980
+			},
+			"text": " and"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,980",
+				"to": "00:00:03,440"
+			},
+			"offsets": {
+				"from": 2980,
+				"to": 3440
+			},
+			"text": " tape."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,440",
+				"to": "00:00:03,750"
+			},
+			"offsets": {
+				"from": 3440,
+				"to": 3750
+			},
+			"text": " Push"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,750",
+				"to": "00:00:04,160"
+			},
+			"offsets": {
+				"from": 3750,
+				"to": 4160
+			},
+			"text": " them,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,160",
+				"to": "00:00:04,540"
+			},
+			"offsets": {
+				"from": 4160,
+				"to": 4540
+			},
+			"text": " which"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,540",
+				"to": "00:00:04,750"
+			},
+			"offsets": {
+				"from": 4540,
+				"to": 4750
+			},
+			"text": " one"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,750",
+				"to": "00:00:05,600"
+			},
+			"offsets": {
+				"from": 4750,
+				"to": 5600
+			},
+			"text": " squashes."
+		}
+	]
+}

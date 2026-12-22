@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>* { margin:0; padding:0; box-sizing:border-box; } html, body { width:1920px; height:1080px; overflow:hidden; background:#1d4a45; } #root { position:relative; width:100%; height:100%; }</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="29" data-width="1920" data-height="1080">
+      <div id="board" data-composition-id="board" data-composition-src="compositions/board.html" data-start="0" data-duration="23.6" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="photo" data-composition-id="photo" data-composition-src="compositions/photo.html" data-start="23.6" data-duration="5.4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="vo-l1" class="clip" src="assets/vo/l1.wav" data-start="0.60" data-duration="6.34" data-track-index="20" data-volume="1"></audio>
+      <audio id="vo-l2" class="clip" src="assets/vo/l2.wav" data-start="7.40" data-duration="5.72" data-track-index="20" data-volume="1"></audio>
+      <audio id="vo-l3" class="clip" src="assets/vo/l3.wav" data-start="13.60" data-duration="2.90" data-track-index="20" data-volume="1"></audio>
+      <audio id="vo-l4" class="clip" src="assets/vo/l4.wav" data-start="17.00" data-duration="5.72" data-track-index="20" data-volume="1"></audio>
+      <audio id="vo-l5" class="clip" src="assets/vo/l5.wav" data-start="24.10" data-duration="2.56" data-track-index="20" data-volume="1"></audio>
+      <audio id="bgm" class="clip" src="assets/bgm.wav" data-start="0" data-duration="29" data-track-index="21" data-volume="0.12"></audio>
+      <audio id="sfx1" class="clip" src="assets/sfx/click.mp3" data-start="16.81" data-duration="0.36" data-track-index="31" data-volume="0.6"></audio>
+      <audio id="sfx2" class="clip" src="assets/sfx/pop.mp3" data-start="18.88" data-duration="0.72" data-track-index="32" data-volume="0.35"></audio>
+      <audio id="sfx3" class="clip" src="assets/sfx/sparkle.mp3" data-start="20.22" data-duration="1.80" data-track-index="30" data-volume="0.35"></audio>
+      <audio id="sfx4" class="clip" src="assets/sfx/whoosh.mp3" data-start="23.45" data-duration="0.57" data-track-index="31" data-volume="0.35"></audio>
+      <audio id="sfx5" class="clip" src="assets/sfx/pop.mp3" data-start="25.90" data-duration="0.72" data-track-index="32" data-volume="0.35"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.set({}, {}, 29);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,83 @@
+<template>
+  <style>
+    @font-face { font-family: "Patrick Hand"; src: url("assets/fonts/PatrickHand.woff2") format("woff2"); }
+    #root { position:absolute; inset:0; overflow:hidden; background:#1d4a45; }
+    #root svg.art { position:absolute; left:0; top:0; width:1920px; height:1080px; overflow:visible; }
+    #root .chalk { position:absolute; font-family:"Patrick Hand", sans-serif; white-space:nowrap; line-height:1.1; }
+    #root .b-lab { font: 64px "Patrick Hand", sans-serif; fill:#f3efe4; text-anchor:middle; dominant-baseline:central; }
+  </style>
+  <div id="root" data-composition-id="photo" data-width="1920" data-height="1080" data-duration="5.4" data-layout-allow-overflow>
+    <div id="photo-cam" style="position:absolute;inset:0"><div id="ph-pan" style="position:absolute;left:0;top:-131px;width:1920px;height:1341px">
+      <img src="assets/img/pratt-truss.jpg" style="position:absolute;left:0;top:0;width:1920px;height:1341px"/>
+      <svg viewBox="0 0 1024 715" style="position:absolute;left:0;top:0;width:1920px;height:1341px;overflow:visible"><g filter="url(#ph-chalk)"><polygon id="ph-f0" points="650,205 862,530 648,508" fill="#ffd54a" opacity="0"/>
+    <polygon id="ph-o0" points="650,205 862,530 648,508" fill="none" stroke="#ffd54a" stroke-width="5" stroke-linejoin="round" stroke-dasharray="906.2" stroke-dashoffset="906.2" opacity="0"/><polygon id="ph-f1" points="470,180 650,205 640,505" fill="#ff9f43" opacity="0"/>
+    <polygon id="ph-o1" points="470,180 650,205 640,505" fill="none" stroke="#ff9f43" stroke-width="5" stroke-linejoin="round" stroke-dasharray="848.7" stroke-dashoffset="848.7" opacity="0"/><polygon id="ph-f2" points="236,306 197,500 285,503" fill="#ffd54a" opacity="0"/>
+    <polygon id="ph-o2" points="236,306 197,500 285,503" fill="none" stroke="#ffd54a" stroke-width="5" stroke-linejoin="round" stroke-dasharray="488.9" stroke-dashoffset="488.9" opacity="0"/></g>
+        <defs><filter id="ph-chalk"><feTurbulence type="fractalNoise" baseFrequency="2.2" numOctaves="1" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter></defs></svg>
+    </div>
+    <svg class="art" viewBox="0 0 1920 1080"><defs><linearGradient id="ph-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.65" stop-color="#e9f0f6"/><stop offset="1" stop-color="#b9c8d8"/></linearGradient>
+  <linearGradient id="ph-visor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24476d"/><stop offset="1" stop-color="#0b1f38"/></linearGradient>
+  <radialGradient id="ph-ear" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#ff8a7a"/><stop offset="1" stop-color="#c8423a"/></radialGradient><filter id="ph-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000" flood-opacity="0.35"/></filter></defs>
+      <g filter="url(#ph-sh)"><g transform="translate(1700,1080) scale(1)">
+  <ellipse id="ph-shadow" cx="0" cy="0" rx="74" ry="13" fill="#000" opacity="0.28"/>
+  <g id="ph-pip"><g id="ph-bob">
+    <ellipse cx="0" cy="-24" rx="40" ry="12" fill="#0f2a4a"/>
+    <g id="ph-armR"><path d="M58 -128 Q96 -110 104 -72" stroke="#0f2a4a" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M58 -128 Q96 -110 104 -72" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/><circle cx="104" cy="-68" r="19" fill="#fff" stroke="#0f2a4a" stroke-width="6"/></g>
+    <rect x="-62" y="-152" width="124" height="122" rx="52" fill="url(#ph-body)" stroke="#0f2a4a" stroke-width="6"/>
+    <path d="M-20 -76 L20 -76 L0 -112 Z" fill="#ffd54a" stroke="#0f2a4a" stroke-width="4" stroke-linejoin="round"/>
+    <g id="ph-head">
+      <circle cx="-100" cy="-236" r="19" fill="url(#ph-ear)" stroke="#0f2a4a" stroke-width="5"/><circle cx="100" cy="-236" r="19" fill="url(#ph-ear)" stroke="#0f2a4a" stroke-width="5"/>
+      <line x1="0" y1="-312" x2="0" y2="-346" stroke="#0f2a4a" stroke-width="7"/><circle cx="0" cy="-352" r="13" fill="#e8574a" stroke="#0f2a4a" stroke-width="5"/>
+      <rect x="-96" y="-314" width="192" height="156" rx="72" fill="url(#ph-body)" stroke="#0f2a4a" stroke-width="6"/>
+      <ellipse cx="-46" cy="-292" rx="34" ry="11" fill="#fff" opacity="0.9" transform="rotate(-14 -46 -292)"/>
+      <rect x="-74" y="-290" width="148" height="100" rx="46" fill="url(#ph-visor)"/>
+      <g id="ph-eyes"><ellipse cx="-31" cy="-246" rx="15" ry="20" fill="#9ef3ff"/><ellipse cx="31" cy="-246" rx="15" ry="20" fill="#9ef3ff"/>
+        <circle cx="-26" cy="-254" r="5" fill="#fff"/><circle cx="36" cy="-254" r="5" fill="#fff"/></g>
+      <rect id="ph-browL" x="-46" y="-282" width="30" height="7" rx="3.5" fill="#9ef3ff"/>
+      <rect id="ph-browR" x="16" y="-282" width="30" height="7" rx="3.5" fill="#9ef3ff"/>
+      <ellipse id="ph-mouth" cx="0" cy="-210" rx="13" ry="2.5" fill="#9ef3ff"/>
+    </g>
+  </g></g></g></g></svg><div id="ph-cap" class="chalk" style="left:90px;top:860px;font-size:84px;color:#fff;text-shadow:0 4px 0 rgba(0,0,0,.45);clip-path:inset(0 100% 0 0)">Real bridge. <span style="color:#ffd54a">Real triangles.</span></div>
+    <div style="position:absolute;left:28px;bottom:20px;font:600 22px Nunito,sans-serif;color:#fff;opacity:.75;text-shadow:0 1px 2px #000">Photo: Patrick Feller, CC BY 2.0</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ph-pan",{scale:1.02},{scale:1.22,duration:5.4,ease:"power1.inOut",transformOrigin:"62% 45%",immediateRender:true},0);
+    tl.fromTo("#ph-pip",{y:420},{y:0,duration:0.5,ease:"back.out(1.5)",immediateRender:true},0.1);
+    tl.fromTo("#ph-o0",{opacity:1,attr:{"stroke-dashoffset":906.2}},{opacity:1,attr:{"stroke-dashoffset":0},duration:0.45,ease:"power2.inOut",immediateRender:true},1.34);
+    tl.fromTo("#ph-o1",{opacity:1,attr:{"stroke-dashoffset":848.7}},{opacity:1,attr:{"stroke-dashoffset":0},duration:0.45,ease:"power2.inOut",immediateRender:true},1.64);
+    tl.fromTo("#ph-o2",{opacity:1,attr:{"stroke-dashoffset":488.9}},{opacity:1,attr:{"stroke-dashoffset":0},duration:0.45,ease:"power2.inOut",immediateRender:true},1.94);
+    tl.fromTo("#ph-f0",{opacity:0},{opacity:0.26,duration:0.25,immediateRender:true},2.30);
+    tl.fromTo("#ph-f1",{opacity:0},{opacity:0.26,duration:0.25,immediateRender:true},2.42);
+    tl.fromTo("#ph-f2",{opacity:0},{opacity:0.26,duration:0.25,immediateRender:true},2.54);
+    tl.fromTo("#ph-cap",{clipPath:"inset(0 100% -20% 0)"},{clipPath:"inset(0 0% -20% 0)",duration:0.8,ease:"none",immediateRender:true},2.8);
+    tl.to("#ph-armR",{rotation:-150,svgOrigin:"58 -128",duration:0.3,ease:"back.out(2)"},1.34);
+    tl.fromTo("#ph-eyes",{scaleY:1},{keyframes:[{scaleY:0.08,duration:0.06},{scaleY:1,duration:0.1}],transformOrigin:"50% 50%",immediateRender:false},1.4);
+    tl.fromTo("#ph-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},0.00);tl.fromTo("#ph-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},1.60);tl.fromTo("#ph-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},3.20);tl.fromTo("#ph-bob",{y:0},{y:-7,duration:0.8,ease:"sine.inOut",yoyo:true,repeat:1,immediateRender:false},4.80);
+    tl.set("#ph-mouth",{attr:{rx:16,ry:12}},0.56);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:5}},0.78);
+    tl.set("#ph-mouth",{attr:{rx:16,ry:12}},0.87);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:3}},1.00);
+    tl.set("#ph-mouth",{attr:{rx:19,ry:7}},1.06);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:5}},1.26);
+    tl.set("#ph-mouth",{attr:{rx:19,ry:7}},1.34);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:3}},1.48);
+    tl.set("#ph-mouth",{attr:{rx:19,ry:7}},1.54);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:3}},1.69);
+    tl.set("#ph-mouth",{attr:{rx:16,ry:12}},1.75);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:3}},1.85);
+    tl.set("#ph-mouth",{attr:{rx:19,ry:7}},1.90);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:3}},2.00);
+    tl.set("#ph-mouth",{attr:{rx:11,ry:12}},2.05);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:3}},2.15);
+    tl.set("#ph-mouth",{attr:{rx:11,ry:12}},2.19);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:3}},2.27);
+    tl.set("#ph-mouth",{attr:{rx:19,ry:7}},2.30);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:5}},2.55);
+    tl.set("#ph-mouth",{attr:{rx:19,ry:7}},2.65);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:5}},2.90);
+    tl.set("#ph-mouth",{attr:{rx:13,ry:2.5}},3.06);
+    tl.set({}, {}, 5.4);
+    window.__timelines["photo"] = tl;
+  </script>
+</template>

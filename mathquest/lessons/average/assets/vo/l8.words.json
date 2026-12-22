@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "../../models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,390"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 390
+			},
+			"text": " Share"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,390",
+				"to": "00:00:00,800"
+			},
+			"offsets": {
+				"from": 390,
+				"to": 800
+			},
+			"text": " 15"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,800",
+				"to": "00:00:01,310"
+			},
+			"offsets": {
+				"from": 800,
+				"to": 1310
+			},
+			"text": " between"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,310",
+				"to": "00:00:01,670"
+			},
+			"offsets": {
+				"from": 1310,
+				"to": 1670
+			},
+			"text": " three"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,670",
+				"to": "00:00:02,220"
+			},
+			"offsets": {
+				"from": 1670,
+				"to": 2220
+			},
+			"text": " friends."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,220",
+				"to": "00:00:02,770"
+			},
+			"offsets": {
+				"from": 2220,
+				"to": 2770
+			},
+			"text": " 15"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,770",
+				"to": "00:00:03,400"
+			},
+			"offsets": {
+				"from": 2770,
+				"to": 3400
+			},
+			"text": " divided"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,400",
+				"to": "00:00:03,540"
+			},
+			"offsets": {
+				"from": 3400,
+				"to": 3540
+			},
+			"text": " by"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,540",
+				"to": "00:00:03,980"
+			},
+			"offsets": {
+				"from": 3540,
+				"to": 3980
+			},
+			"text": " three"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,980",
+				"to": "00:00:04,500"
+			},
+			"offsets": {
+				"from": 3980,
+				"to": 4500
+			},
+			"text": " is"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,500",
+				"to": "00:00:04,800"
+			},
+			"offsets": {
+				"from": 4500,
+				"to": 4800
+			},
+			"text": " five."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,800",
+				"to": "00:00:05,190"
+			},
+			"offsets": {
+				"from": 4800,
+				"to": 5190
+			},
+			"text": " Same"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,190",
+				"to": "00:00:05,940"
+			},
+			"offsets": {
+				"from": 5190,
+				"to": 5940
+			},
+			"text": " answer."
+		}
+	]
+}

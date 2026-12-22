@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "../../models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 60
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,060",
+				"to": "00:00:00,780"
+			},
+			"offsets": {
+				"from": 60,
+				"to": 780
+			},
+			"text": " Uh-oh,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,780",
+				"to": "00:00:00,970"
+			},
+			"offsets": {
+				"from": 780,
+				"to": 970
+			},
+			"text": " CD"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,970",
+				"to": "00:00:01,050"
+			},
+			"offsets": {
+				"from": 970,
+				"to": 1050
+			},
+			"text": " has"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,050",
+				"to": "00:00:01,320"
+			},
+			"offsets": {
+				"from": 1050,
+				"to": 1320
+			},
+			"text": " two"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,320",
+				"to": "00:00:02,420"
+			},
+			"offsets": {
+				"from": 1320,
+				"to": 2420
+			},
+			"text": " dumplings,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,420",
+				"to": "00:00:02,550"
+			},
+			"offsets": {
+				"from": 2420,
+				"to": 2550
+			},
+			"text": " May"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,550",
+				"to": "00:00:02,760"
+			},
+			"offsets": {
+				"from": 2550,
+				"to": 2760
+			},
+			"text": " has"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,760",
+				"to": "00:00:03,340"
+			},
+			"offsets": {
+				"from": 2760,
+				"to": 3340
+			},
+			"text": " seven,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,340",
+				"to": "00:00:03,550"
+			},
+			"offsets": {
+				"from": 3340,
+				"to": 3550
+			},
+			"text": " and"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,550",
+				"to": "00:00:04,000"
+			},
+			"offsets": {
+				"from": 3550,
+				"to": 4000
+			},
+			"text": " Arjun"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,000",
+				"to": "00:00:04,350"
+			},
+			"offsets": {
+				"from": 4000,
+				"to": 4350
+			},
+			"text": " has"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,350",
+				"to": "00:00:04,720"
+			},
+			"offsets": {
+				"from": 4350,
+				"to": 4720
+			},
+			"text": " six."
+		}
+	]
+}

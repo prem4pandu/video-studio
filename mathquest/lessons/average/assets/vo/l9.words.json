@@ -1,0 +1,153 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "../../models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,180"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 180
+			},
+			"text": " So"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,180",
+				"to": "00:00:00,450"
+			},
+			"offsets": {
+				"from": 180,
+				"to": 450
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,450",
+				"to": "00:00:01,090"
+			},
+			"offsets": {
+				"from": 450,
+				"to": 1090
+			},
+			"text": " average"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,090",
+				"to": "00:00:01,290"
+			},
+			"offsets": {
+				"from": 1090,
+				"to": 1290
+			},
+			"text": " is"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,290",
+				"to": "00:00:01,540"
+			},
+			"offsets": {
+				"from": 1290,
+				"to": 1540
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,540",
+				"to": "00:00:02,110"
+			},
+			"offsets": {
+				"from": 1540,
+				"to": 2110
+			},
+			"text": " total,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,110",
+				"to": "00:00:02,710"
+			},
+			"offsets": {
+				"from": 2110,
+				"to": 2710
+			},
+			"text": " divided"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,710",
+				"to": "00:00:02,920"
+			},
+			"offsets": {
+				"from": 2710,
+				"to": 2920
+			},
+			"text": " by"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,920",
+				"to": "00:00:03,140"
+			},
+			"offsets": {
+				"from": 2920,
+				"to": 3140
+			},
+			"text": " how"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,140",
+				"to": "00:00:03,760"
+			},
+			"offsets": {
+				"from": 3140,
+				"to": 3760
+			},
+			"text": " many."
+		}
+	]
+}

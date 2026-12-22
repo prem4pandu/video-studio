@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "../../models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,030"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 30
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,030",
+				"to": "00:00:00,690"
+			},
+			"offsets": {
+				"from": 30,
+				"to": 690
+			},
+			"text": " 24"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,690",
+				"to": "00:00:01,480"
+			},
+			"offsets": {
+				"from": 690,
+				"to": 1480
+			},
+			"text": " divided"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,480",
+				"to": "00:00:01,670"
+			},
+			"offsets": {
+				"from": 1480,
+				"to": 1670
+			},
+			"text": " by"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,670",
+				"to": "00:00:01,990"
+			},
+			"offsets": {
+				"from": 1670,
+				"to": 1990
+			},
+			"text": " 4"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,990",
+				"to": "00:00:02,240"
+			},
+			"offsets": {
+				"from": 1990,
+				"to": 2240
+			},
+			"text": " is"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,240",
+				"to": "00:00:02,920"
+			},
+			"offsets": {
+				"from": 2240,
+				"to": 2920
+			},
+			"text": " 6."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,920",
+				"to": "00:00:03,190"
+			},
+			"offsets": {
+				"from": 2920,
+				"to": 3190
+			},
+			"text": " May"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,190",
+				"to": "00:00:03,560"
+			},
+			"offsets": {
+				"from": 3190,
+				"to": 3560
+			},
+			"text": " read"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,560",
+				"to": "00:00:03,830"
+			},
+			"offsets": {
+				"from": 3560,
+				"to": 3830
+			},
+			"text": " six"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,830",
+				"to": "00:00:04,380"
+			},
+			"offsets": {
+				"from": 3830,
+				"to": 4380
+			},
+			"text": " pages"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,380",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 4380,
+				"to": 4400
+			},
+			"text": " a"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,400",
+				"to": "00:00:04,650"
+			},
+			"offsets": {
+				"from": 4400,
+				"to": 4650
+			},
+			"text": " day"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,650",
+				"to": "00:00:04,820"
+			},
+			"offsets": {
+				"from": 4650,
+				"to": 4820
+			},
+			"text": " on"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,820",
+				"to": "00:00:05,800"
+			},
+			"offsets": {
+				"from": 4820,
+				"to": 5800
+			},
+			"text": " average."
+		}
+	]
+}

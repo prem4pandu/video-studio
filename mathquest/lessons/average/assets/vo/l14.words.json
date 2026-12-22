@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "../../models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,090"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 90
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,090",
+				"to": "00:00:00,270"
+			},
+			"offsets": {
+				"from": 90,
+				"to": 270
+			},
+			"text": " The"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,270",
+				"to": "00:00:00,830"
+			},
+			"offsets": {
+				"from": 270,
+				"to": 830
+			},
+			"text": " average"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,830",
+				"to": "00:00:00,990"
+			},
+			"offsets": {
+				"from": 830,
+				"to": 990
+			},
+			"text": " is"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,990",
+				"to": "00:00:01,240"
+			},
+			"offsets": {
+				"from": 990,
+				"to": 1240
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,240",
+				"to": "00:00:01,570"
+			},
+			"offsets": {
+				"from": 1240,
+				"to": 1570
+			},
+			"text": " fair"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,570",
+				"to": "00:00:02,240"
+			},
+			"offsets": {
+				"from": 1570,
+				"to": 2240
+			},
+			"text": " share,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,240",
+				"to": "00:00:02,390"
+			},
+			"offsets": {
+				"from": 2240,
+				"to": 2390
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,390",
+				"to": "00:00:02,990"
+			},
+			"offsets": {
+				"from": 2390,
+				"to": 2990
+			},
+			"text": " total"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,990",
+				"to": "00:00:03,460"
+			},
+			"offsets": {
+				"from": 2990,
+				"to": 3460
+			},
+			"text": " divided"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,460",
+				"to": "00:00:03,640"
+			},
+			"offsets": {
+				"from": 3460,
+				"to": 3640
+			},
+			"text": " by"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,640",
+				"to": "00:00:03,910"
+			},
+			"offsets": {
+				"from": 3640,
+				"to": 3910
+			},
+			"text": " how"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,910",
+				"to": "00:00:04,540"
+			},
+			"offsets": {
+				"from": 3910,
+				"to": 4540
+			},
+			"text": " many."
+		}
+	]
+}

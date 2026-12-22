@@ -1,0 +1,33 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;overflow:hidden;background:#cfeaf7;font-family:Nunito,sans-serif}
+#root svg.s5-art{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visible}
+.s5-se{stroke:#b9783a;stroke-width:26;stroke-linecap:round}
+.s5-sw{stroke:#e0a862;stroke-width:15;stroke-linecap:round}
+.s5-title{position:absolute;left:0;top:70px;width:1920px;text-align:center;color:#0f2a4a;font-weight:900;font-size:96px;letter-spacing:-1px;opacity:0}
+.s5-lab{position:absolute;color:#0f2a4a;font-weight:900;font-size:80px;letter-spacing:-1px;opacity:0;white-space:nowrap}
+.s5-hl{background:#ffd54a;padding:0 22px;border-radius:14px;box-shadow:0 6px 0 rgba(15,42,74,.18)}
+.s5-badge text{font:900 30px Nunito,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:central}
+</style>
+  <div id="root" data-composition-id="brace" data-width="1920" data-height="1080" data-duration="6.5" data-layout-allow-overflow>
+    <div id="s5-cam" style="position:absolute;inset:0">
+      <svg class="s5-art" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"><defs><filter id="s5-sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="0" flood-color="#0f2a4a" flood-opacity="0.18"/></filter></defs><ellipse cx="360" cy="700" rx="520" ry="150" fill="#b6e3a0"/><ellipse cx="1560" cy="710" rx="620" ry="180" fill="#b6e3a0"/><g transform="translate(300,180) scale(1)" filter="url(#s5-sh)"><ellipse cx="0" cy="0" rx="90" ry="38" fill="#fff"/><ellipse cx="-55" cy="12" rx="60" ry="30" fill="#fff"/><ellipse cx="60" cy="10" rx="70" ry="32" fill="#fff"/></g><g transform="translate(1500,150) scale(1.2)" filter="url(#s5-sh)"><ellipse cx="0" cy="0" rx="90" ry="38" fill="#fff"/><ellipse cx="-55" cy="12" rx="60" ry="30" fill="#fff"/><ellipse cx="60" cy="10" rx="70" ry="32" fill="#fff"/></g><g transform="translate(1080,300) scale(0.8)" filter="url(#s5-sh)"><ellipse cx="0" cy="0" rx="90" ry="38" fill="#fff"/><ellipse cx="-55" cy="12" rx="60" ry="30" fill="#fff"/><ellipse cx="60" cy="10" rx="70" ry="32" fill="#fff"/></g><rect x="0" y="880" width="1920" height="200" fill="#8fd16a"/><rect x="0" y="880" width="1920" height="16" fill="#6fb04c"/><g id="s5-sq" filter="url(#s5-sh)"><polygon id="s5-fa" points="720,860 720,380 1200,380" fill="#ffd54a" opacity="0"/><polygon id="s5-fb" points="720,860 1200,860 1200,380" fill="#ffd54a" opacity="0"/><g id="s5-dg" opacity="0"><g id="s5-d" ><line class="s5-se" x1="720" y1="860" x2="1200" y2="380"/><line class="s5-sw" x1="720" y1="860" x2="1200" y2="380"/></g></g><g id="s5-sb" ><line class="s5-se" x1="720" y1="860" x2="1200" y2="860"/><line class="s5-sw" x1="720" y1="860" x2="1200" y2="860"/></g><g id="s5-sr" ><line class="s5-se" x1="1200" y1="860" x2="1440" y2="444.3"/><line class="s5-sw" x1="1200" y1="860" x2="1440" y2="444.3"/></g><g id="s5-st" ><line class="s5-se" x1="960" y1="444.3" x2="1440" y2="444.3"/><line class="s5-sw" x1="960" y1="444.3" x2="1440" y2="444.3"/></g><g id="s5-sl" ><line class="s5-se" x1="720" y1="860" x2="960" y2="444.3"/><line class="s5-sw" x1="720" y1="860" x2="960" y2="444.3"/></g>
+    <circle id="s5-j0" cx="720" cy="860" r="11" fill="#0f2a4a"/><circle id="s5-j1" cx="1200" cy="860" r="11" fill="#0f2a4a"/><circle id="s5-j2" cx="1440" cy="444.3" r="11" fill="#0f2a4a"/><circle id="s5-j3" cx="960" cy="444.3" r="11" fill="#0f2a4a"/></g><g id="s5-hand" filter="url(#s5-sh)"><line id="s5-arm" x1="-120" y1="524" x2="928" y2="444" stroke="#0f2a4a" stroke-width="22" stroke-linecap="round"/><circle id="s5-mitt" cx="928" cy="444" r="34" fill="#fff" stroke="#0f2a4a" stroke-width="8"/></g></svg>
+      <div id="s5-qm" class="s5-lab" style="left:1330px;top:300px;font-size:200px">?</div>
+     <div id="s5-l" class="s5-lab" style="left:1290px;top:520px;font-size:96px"><span class="s5-hl">2 triangles!</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s5-arm",{attr:{x2:928,y2:444}},{attr:{x2:-220,y2:380},duration:0.45,ease:"power2.in",immediateRender:false},0.15);tl.fromTo("#s5-mitt",{attr:{cx:928,cy:444}},{attr:{cx:-220,cy:380},duration:0.45,ease:"power2.in",immediateRender:false},0.15);
+    tl.fromTo("#s5-sr line",{attr:{x1:1200,y1:860,x2:1440,y2:444.3}},{attr:{x1:1200,y1:860,x2:1200,y2:380},duration:0.8,ease:"elastic.out(1,0.5)",immediateRender:false},0.3);tl.fromTo("#s5-st line",{attr:{x1:960,y1:444.3,x2:1440,y2:444.3}},{attr:{x1:720,y1:380,x2:1200,y2:380},duration:0.8,ease:"elastic.out(1,0.5)",immediateRender:false},0.3);tl.fromTo("#s5-sl line",{attr:{x1:720,y1:860,x2:960,y2:444.3}},{attr:{x1:720,y1:860,x2:720,y2:380},duration:0.8,ease:"elastic.out(1,0.5)",immediateRender:false},0.3);tl.fromTo("#s5-j2",{attr:{cx:1440,cy:444.3}},{attr:{cx:1200,cy:380},duration:0.8,ease:"elastic.out(1,0.5)",immediateRender:false},0.3);tl.fromTo("#s5-j3",{attr:{cx:960,cy:444.3}},{attr:{cx:720,cy:380},duration:0.8,ease:"elastic.out(1,0.5)",immediateRender:false},0.3);
+    tl.fromTo("#s5-dg",{y:-820,opacity:1},{y:0,opacity:1,duration:0.5,ease:"back.out(1.2)",immediateRender:true},0.96);
+    tl.fromTo("#s5-qm",{opacity:0,scale:0.3},{opacity:1,scale:1,duration:0.45,ease:"back.out(2)",transformOrigin:"50% 50%",immediateRender:true},2.7);
+    tl.fromTo("#s5-qm",{opacity:1},{opacity:0,duration:0.15,ease:"power1.in",immediateRender:false},4);
+    tl.fromTo("#s5-fa",{opacity:0},{opacity:0.9,duration:0.2,immediateRender:true},4.12);
+    tl.fromTo("#s5-fb",{opacity:0},{opacity:0.9,duration:0.2,immediateRender:true},4.34);
+    tl.fromTo("#s5-l",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:0.45,ease:"back.out(2)",transformOrigin:"50% 50%",immediateRender:true},4.45);
+    tl.set({}, {}, 6.5);
+    window.__timelines["brace"] = tl;
+  </script>
+</template>

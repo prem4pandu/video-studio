@@ -1,0 +1,70 @@
+{
+  "name": "Mei",
+  "phenotype": {
+    "gender": 0.0,
+    "age": 0.16,
+    "muscle": 0.5,
+    "weight": 0.55,
+    "height": 0.45,
+    "proportions": 0.5,
+    "cupsize": 0.5,
+    "firmness": 0.5,
+    "race": {
+      "asian": 1.0,
+      "caucasian": 0.0,
+      "african": 0.0
+    }
+  },
+  "targets": {
+    "l-eye-scale-incr": 1.0,
+    "r-eye-scale-incr": 1.0,
+    "head-age-decr": 1.0,
+    "head-round": 0.6,
+    "head-fat-incr": 0.3
+  },
+  "head_scale": 1.12,
+  "skin_mhmat": "young_asian_female/young_asian_female.mhmat",
+  "eyes": "high-poly/high-poly.mhclo",
+  "eyes_material_settings": {
+    "IrisMajorColor": [
+      0.16,
+      0.08,
+      0.035,
+      1.0
+    ],
+    "IrisMinorColor": [
+      0.05,
+      0.025,
+      0.012,
+      1.0
+    ],
+    "IrisSection4Color": [
+      0.02,
+      0.012,
+      0.008,
+      1.0
+    ],
+    "PupilSize": 0.34,
+    "IrisToEyeWhiteRelation": 0.45
+  },
+  "eyebrows": "eyebrow010/eyebrow010.mhclo",
+  "eyelashes": "eyelashes01/eyelashes01.mhclo",
+  "hair": "ponytail01/ponytail01.mhclo",
+  "clothes": [
+    "female_casualsuit01/female_casualsuit01.mhclo",
+    "shoes02/shoes02.mhclo"
+  ],
+  "tint": {
+    "ponytail01": [
+      0.05,
+      0.035,
+      0.03
+    ],
+    "eyebrow": [
+      0.08,
+      0.05,
+      0.04
+    ]
+  },
+  "rig": "default"
+}

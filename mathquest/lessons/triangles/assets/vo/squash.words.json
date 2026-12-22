@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/premkumarmamidi/Development/Ideas/koobits-app/video/models/ggml-base.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,100"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 100
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,100",
+				"to": "00:00:00,270"
+			},
+			"offsets": {
+				"from": 100,
+				"to": 270
+			},
+			"text": " Here"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,270",
+				"to": "00:00:00,580"
+			},
+			"offsets": {
+				"from": 270,
+				"to": 580
+			},
+			"text": " comes"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,580",
+				"to": "00:00:00,790"
+			},
+			"offsets": {
+				"from": 580,
+				"to": 790
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,790",
+				"to": "00:00:01,340"
+			},
+			"offsets": {
+				"from": 790,
+				"to": 1340
+			},
+			"text": " truck."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,340",
+				"to": "00:00:01,480"
+			},
+			"offsets": {
+				"from": 1340,
+				"to": 1480
+			},
+			"text": " Oh"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,480",
+				"to": "00:00:01,760"
+			},
+			"offsets": {
+				"from": 1480,
+				"to": 1760
+			},
+			"text": " no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,760",
+				"to": "00:00:01,960"
+			},
+			"offsets": {
+				"from": 1760,
+				"to": 1960
+			},
+			"text": " the"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,960",
+				"to": "00:00:02,660"
+			},
+			"offsets": {
+				"from": 1960,
+				"to": 2660
+			},
+			"text": " squares"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,660",
+				"to": "00:00:02,670"
+			},
+			"offsets": {
+				"from": 2660,
+				"to": 2670
+			},
+			"text": " are"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,670",
+				"to": "00:00:03,380"
+			},
+			"offsets": {
+				"from": 2670,
+				"to": 3380
+			},
+			"text": " squashing"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:03,800"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 3800
+			},
+			"text": " flat."
+		}
+	]
+}
